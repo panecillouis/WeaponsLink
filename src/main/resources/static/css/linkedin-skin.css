@@ -1,1 +1,428 @@
-:root{--lkd-bg:#0b0f14;--lkd-surface:#11161c;--lkd-border:#1f2732;--lkd-text:#e8eef5;--lkd-primary:#0a66c2;--lkd-pill:#1b2735;--lkd-banner:#17324b} .lkd-body{background:var(--lkd-bg);color:var(--lkd-text)} .lkd-card{background:var(--lkd-surface);border:1px solid var(--lkd-border);border-radius:12px;overflow:hidden} .lkd-pill{background:var(--lkd-pill);padding:4px 10px;border-radius:999px;margin:3px;display:inline-block} .lkd-profile__banner{height:120px;background:linear-gradient(90deg,var(--lkd-banner),#0a66c2)} .lkd-result{display:grid;grid-template-columns:56px 1fr auto;gap:12px;margin-bottom:12px} .lkd-shell{max-width:1120px;margin:16px auto;display:grid;grid-template-columns:260px 1fr 300px;gap:16px} .lkd-profile{max-width:1120px;margin:16px auto}
+/* Variables de color mejoradas - Tema LinkedIn profesional */
+:root {
+  --lkd-bg: #f3f2ef;
+  --lkd-surface: #ffffff;
+  --lkd-border: #d4d2cf;
+  --lkd-text: #191919;
+  --lkd-text-muted: #666666;
+  --lkd-primary: #0a66c2;
+  --lkd-primary-hover: #004182;
+  --lkd-pill: #e8f3ff;
+  --lkd-pill-text: #0a66c2;
+  --lkd-banner: linear-gradient(135deg, #0a66c2 0%, #004182 100%);
+  --lkd-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --lkd-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Body */
+.lkd-body {
+  background: var(--lkd-bg);
+  color: var(--lkd-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header / Topnav */
+.lkd-topnav {
+  background: var(--lkd-surface);
+  border-bottom: 1px solid var(--lkd-border);
+  box-shadow: var(--lkd-shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.lkd-topnav__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.lkd-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.lkd-logo {
+  width: 36px;
+  height: 36px;
+  background: var(--lkd-primary);
+  color: white;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.lkd-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--lkd-text);
+  text-decoration: none;
+}
+
+.lkd-title:hover {
+  color: var(--lkd-primary);
+}
+
+.lkd-search {
+  flex: 1;
+  max-width: 500px;
+}
+
+.lkd-search input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--lkd-border);
+  border-radius: 6px;
+  background: var(--lkd-bg);
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.lkd-search input:focus {
+  outline: none;
+  border-color: var(--lkd-primary);
+  box-shadow: 0 0 0 2px var(--lkd-pill);
+}
+
+.lkd-navicons {
+  display: flex;
+  gap: 8px;
+}
+
+.lkd-ic {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  color: var(--lkd-text-muted);
+  font-size: 20px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.lkd-ic:hover {
+  background: var(--lkd-bg);
+  color: var(--lkd-primary);
+}
+
+/* Cards con sombra y animación */
+.lkd-card {
+  background: var(--lkd-surface);
+  border: 1px solid var(--lkd-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--lkd-shadow);
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.lkd-card:hover {
+  box-shadow: var(--lkd-shadow-hover);
+}
+
+.lkd-card__header {
+  padding: 16px 20px;
+  font-weight: 600;
+  font-size: 18px;
+  border-bottom: 1px solid var(--lkd-border);
+}
+
+.lkd-card__body {
+  padding: 20px;
+}
+
+/* Pills mejoradas */
+.lkd-pill {
+  background: var(--lkd-pill);
+  color: var(--lkd-pill-text);
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin: 4px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.lkd-pill:hover {
+  background: var(--lkd-primary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Banner del perfil */
+.lkd-profile__header {
+  position: relative;
+  background: var(--lkd-surface);
+  border-radius: 12px;
+  overflow: visible;
+  box-shadow: var(--lkd-shadow);
+  margin-bottom: 16px;
+}
+
+.lkd-profile__banner {
+  height: 200px;
+  background: var(--lkd-banner);
+  position: relative;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Avatar mejorado */
+.lkd-profile__avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: var(--lkd-primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  font-weight: 600;
+  border: 6px solid var(--lkd-surface);
+  box-shadow: var(--lkd-shadow);
+  position: absolute;
+  top: 120px;
+  left: 40px;
+  z-index: 10;
+}
+
+/* Headline del perfil */
+.lkd-profile__headline {
+  padding: 90px 40px 24px 220px;
+  position: relative;
+  min-height: 140px;
+}
+
+.lkd-profile__headline h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: var(--lkd-text);
+}
+
+.lkd-muted {
+  color: var(--lkd-text-muted);
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+/* Botones mejorados */
+.lkd-btn {
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  border: 2px solid var(--lkd-primary);
+  margin-right: 12px;
+}
+
+.lkd-btn--primary {
+  background: var(--lkd-primary);
+  color: white;
+}
+
+.lkd-btn--primary:hover {
+  background: var(--lkd-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 102, 194, 0.3);
+}
+
+.lkd-btn:not(.lkd-btn--primary) {
+  background: transparent;
+  color: var(--lkd-primary);
+}
+
+.lkd-btn:not(.lkd-btn--primary):hover {
+  background: var(--lkd-pill);
+  transform: translateY(-2px);
+}
+
+.lkd-head-actions {
+  margin-top: 20px;
+}
+
+/* Grid del perfil */
+.lkd-profile {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.lkd-profile__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 0;
+  margin-top: 24px;
+}
+
+.lkd-profile__main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lkd-profile__side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Lista de conexiones mejorada */
+.lkd-connections {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lkd-connections li {
+  margin-bottom: 12px;
+}
+
+.lkd-connections a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.2s ease;
+}
+
+.lkd-connections a:hover {
+  background: var(--lkd-bg);
+}
+
+.lkd-conn-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--lkd-primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.lkd-conn-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.lkd-conn-name {
+  font-weight: 600;
+  color: var(--lkd-text);
+}
+
+/* Tabla mejorada */
+.lkd-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lkd-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--lkd-border);
+}
+
+.lkd-k {
+  font-weight: 600;
+  width: 30%;
+  color: var(--lkd-text-muted);
+}
+
+.lkd-v {
+  color: var(--lkd-text);
+}
+
+/* Links */
+a {
+  color: var(--lkd-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--lkd-primary-hover);
+  text-decoration: underline;
+}
+
+/* Listas en contacto */
+.lkd-card__body ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lkd-card__body ul li {
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.lkd-card__body ul li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--lkd-primary);
+  font-weight: 600;
+}
+
+.lkd-card__body > div {
+  margin-bottom: 16px;
+}
+
+.lkd-card__body strong {
+  color: var(--lkd-text-muted);
+  font-weight: 600;
+  display: inline-block;
+  min-width: 80px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .lkd-profile__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .lkd-profile__avatar {
+    width: 120px;
+    height: 120px;
+    font-size: 48px;
+    left: 20px;
+    top: 100px;
+  }
+  
+  .lkd-profile__headline {
+    padding: 70px 20px 24px 160px;
+  }
+  
+  .lkd-search {
+    max-width: 300px;
+  }
+  
+  .lkd-topnav__inner {
+    padding: 8px 16px;
+  }
+}
