@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>WeaponsLink · Personas</title>
+  <link rel="icon" type="image/svg+xml" th:href="@{/favicon.png}"/>
+  <link rel="stylesheet" th:href="@{/css/main.css}"/>
+  <link rel="stylesheet" th:href="@{/css/linkedin-skin.css}"/>
+</head>
+<body class="lkd-body">
+  <header class="lkd-topnav">
+    <div class="lkd-topnav__inner">
+      <div class="lkd-brand">
+        <div class="lkd-logo">WL</div>
+        <span class="lkd-title">WeaponsLink</span>
+      </div>
+      <form method="get" action="/" class="lkd-search">
+        <input type="text" name="q" placeholder="Buscar personas, departamentos, skills..." th:value="${q}"/>
+      </form>
+      <nav class="lkd-navicons">
+        <span class="lkd-ic" title="Inicio">🏠</span>
+        <span class="lkd-ic" title="Mi red">👥</span>
+        <span class="lkd-ic" title="Mensajes">💬</span>
+        <span class="lkd-ic" title="Yo">🙂</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lkd-shell">
+    <aside class="lkd-col-left">
+      <section class="lkd-card lkd-card--profile-mini">
+        <div class="lkd-banner"></div>
+        <div class="lkd-avatar">WL</div>
+        <div class="lkd-card__body">
+          <h2 class="lkd-name">Directorio interno</h2>
+          <p class="lkd-muted">Explora empleados y conexiones</p>
+          <div class="lkd-filters">
+            <h3>Filtros rápidos</h3>
+            <ul>
+              <li><a href="?q=Dirección">Dirección</a></li>
+              <li><a href="?q=Ingeniería">Ingeniería</a></li>
+              <li><a href="?q=Retail">Retail</a></li>
+              <li><a href="?q=Seguridad">Seguridad</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <section class="lkd-col-main">
+      <!-- FIX: usar literal substitution para evitar comillas -->
+      <div class="lkd-results-meta" th:text="|${count} resultados|">0 resultados</div>
+
+      <article class="lkd-card lkd-result" th:each="p : ${profiles}">
+        <div class="lkd-result__avatar" th:text="${#strings.substring(p.name,0,1)}">A</div>
+        <div class="lkd-result__body">
+          <h3 class="lkd-result__title">
+            <a th:href="@{'/profiles/' + ${p.id}}" th:text="${p.name}">Nombre Apellido</a>
+          </h3>
+          <div class="lkd-result__meta">
+            <span th:text="${p.title}">Título</span> ·
+            <span th:text="${p.department}">Departamento</span> ·
+            <span th:text="${p.location}">Ubicación</span>
+          </div>
+          <div class="lkd-result__skills">
+            <span class="lkd-pill" th:each="s: ${p.skills}" th:text="${s}">skill</span>
+          </div>
+          <p class="lkd-result__summary" th:text="${p.summary}">Resumen…</p>
+        </div>
+        <div class="lkd-result__actions">
+          <a class="lkd-btn lkd-btn--primary" th:href="@{'/profiles/' + ${p.id}}">Ver perfil</a>
+          <!-- FIX: mailto con literal substitution -->
+          <a class="lkd-btn" th:href="|mailto:${p.email}|">Mensaje</a>
+        </div>
+      </article>
+    </section>
+
+    <aside class="lkd-col-right">
+      <section class="lkd-card">
+        <div class="lkd-card__body">
+          <h3>Talentos destacados</h3>
+          <ul class="lkd-suggest">
+            <li><span>AppSec · OAuth · SSO</span> — <a href="?q=AppSec">ver</a></li>
+            <li><span>Supply Chain · Incoterms</span> — <a href="?q=Incoterms">ver</a></li>
+            <li><span>Retail · POS</span> — <a href="?q=POS">ver</a></li>
+            <li><span>DFIR · EDR</span> — <a href="?q=DFIR">ver</a></li>
+          </ul>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

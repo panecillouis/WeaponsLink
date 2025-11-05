@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title th:text="${p != null ? p.name + ' · WeaponsLink' : 'Perfil'}">Perfil</title>
+  <link rel="icon" type="image/svg+xml" th:href="@{/favicon.png}" />
+  <link rel="stylesheet" th:href="@{/css/main.css}" />
+  <link rel="stylesheet" th:href="@{/css/linkedin-skin.css}" />
+</head>
+<body class="lkd-body">
+  <header class="lkd-topnav">
+    <div class="lkd-topnav__inner">
+      <div class="lkd-brand">
+        <div class="lkd-logo">WL</div>
+        <a class="lkd-title" th:href="@{/}">WeaponsLink</a>
+      </div>
+      <form method="get" th:action="@{/}" class="lkd-search">
+        <input type="text" name="q" placeholder="Buscar personas, departamentos, skills..." />
+      </form>
+      <nav class="lkd-navicons">
+        <a class="lkd-ic" th:href="@{/}" aria-label="Volver">←</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lkd-profile">
+    <section class="lkd-profile__header">
+      <div class="lkd-profile__banner"></div>
+      <div class="lkd-profile__avatar" th:text="${#strings.substring(p.name,0,1)}">A</div>
+      <div class="lkd-profile__headline">
+        <h1 th:text="${p.name}">Nombre Apellido</h1>
+        <div class="lkd-muted">
+          <span th:text="${p.title}">Título</span> ·
+          <span th:text="${p.department}">Departamento</span> ·
+          <span th:text="${p.location}">Ubicación</span>
+        </div>
+        <div class="lkd-head-actions">
+          <a class="lkd-btn lkd-btn--primary" th:href="|mailto:${p.email}|">Enviar mensaje</a>
+          <a class="lkd-btn" th:href="@{/}">Conectar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="lkd-profile__grid">
+      <div class="lkd-profile__main">
+        <article class="lkd-card">
+          <div class="lkd-card__header">Acerca de</div>
+          <div class="lkd-card__body">
+            <p th:text="${p.summary}">Resumen…</p>
+          </div>
+        </article>
+
+        <article class="lkd-card">
+          <div class="lkd-card__header">Skills</div>
+          <div class="lkd-card__body">
+            <span class="lkd-pill" th:each="s : ${p.skills}" th:text="${s}">skill</span>
+          </div>
+        </article>
+
+        <!-- Solo visible para ROLE_ADMIN -->
+        <article class="lkd-card" sec:authorize="hasRole('ADMIN')">
+          <div class="lkd-card__header">Pistas (solo ADMIN)</div>
+
+          <!-- Si hay pistas -->
+          <div class="lkd-card__body" th:if="${p.clues != null and !p.clues.isEmpty()}">
+            <table class="lkd-table">
+              <tr th:each="e : ${p.clues.entrySet()}">
+                <td class="lkd-k" th:text="${e.key}">k</td>
+                <td class="lkd-v" th:text="${e.value}">v</td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Si NO hay pistas -->
+          <div class="lkd-card__body" th:if="${p.clues == null or p.clues.isEmpty()}">
+            <p class="lkd-muted">Sin pistas para este perfil.</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="lkd-profile__side">
+        <article class="lkd-card">
+          <div class="lkd-card__header">Contacto</div>
+          <div class="lkd-card__body">
+            <div><strong>Email:</strong> <a th:href="|mailto:${p.email}|" th:text="${p.email}">email</a></div>
+            <div><strong>Handle:</strong> <span th:text="${p.handle}">@handle</span></div>
+            <div>
+              <strong>Links:</strong>
+              <ul>
+                <li th:each="l : ${p.links}">
+                  <a th:href="${l}" th:text="${l}" target="_blank" rel="noopener noreferrer">link</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="lkd-card">
+          <div class="lkd-card__header">Conexiones</div>
+          <div class="lkd-card__body">
+            <ul class="lkd-connections">
+              <li th:each="c : ${p.connections}">
+                <a th:href="@{'/profiles/' + ${c.id}}">
+                  <span class="lkd-conn-avatar" th:text="${#strings.substring(c.name,0,1)}">C</span>
+                  <div class="lkd-conn-text">
+                    <span class="lkd-conn-name" th:text="${c.name}">Nombre</span>
+                    <span class="lkd-muted" th:text="${c.title}">Título</span>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>

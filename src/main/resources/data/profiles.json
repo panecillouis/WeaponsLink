@@ -1,0 +1,1127 @@
+[
+    {
+        "id": "mason-hughes",
+        "name": "Mason Hughes",
+        "title": "CEO",
+        "department": "Dirección",
+        "location": "Dallas, TX, US",
+        "email": "mason.hughes@weaponsbara",
+        "handle": "@mason_h",
+        "skills": [
+            "gestión",
+            "estrategia",
+            "compliance",
+            "ventas B2G"
+        ],
+        "summary": "Dirige WeaponsBara y supervisa la expansión de la tienda online.",
+        "links": [
+            "https://careers.weaponsbara/leadership",
+            "https://press.weaponsbara/awards"
+        ],
+        "connections": [
+            "nina-zhang",
+            "owen-ryder",
+            "irene-cole"
+        ],
+        "clues": {
+            "Hint": "El CEO no usa 2FA en 'legacy-portal' (ver commits antiguos)",
+            "LegacyPortal": "legacy.weaponsbara"
+        }
+    },
+    {
+        "id": "nina-zhang",
+        "name": "Nina Zhang",
+        "title": "COO",
+        "department": "Dirección",
+        "location": "Austin, TX, US",
+        "email": "nina.zhang@weaponsbara",
+        "handle": "@nz-ops",
+        "skills": [
+            "operaciones",
+            "supply chain",
+            "OKR",
+            "sourcing"
+        ],
+        "summary": "Operaciones y cadena de suministro. Coordina almacenes y logística internacional.",
+        "links": [
+            "https://logistics.weaponsbara/",
+            "https://blog.weaponsbara/ops-update"
+        ],
+        "connections": [
+            "mason-hughes",
+            "li-wei",
+            "sofia-rios"
+        ],
+        "clues": {
+            "Incoterm": "DDP-CN",
+            "VendorCode": "QF-884",
+            "Note": "El código QF-884 aparece en facturas 'no listadas'."
+        }
+    },
+    {
+        "id": "monica-hernandez",
+        "name": "Mónica Hernández",
+        "title": "Store Clerk (Turno Mañana)",
+        "department": "Retail",
+        "location": "Plano, TX, US",
+        "email": "monica.hernandez@weaponsbara",
+        "handle": "@moni-h",
+        "skills": [
+            "POS",
+            "inventario",
+            "atención cliente"
+        ],
+        "summary": "Atiende mostrador. Gestiona devoluciones y pedidos 'pick-up in store'.",
+        "links": [
+            "https://store.weaponsbara/tx-plano",
+            "https://kb.weaponsbara/retail/faq"
+        ],
+        "connections": [
+            "sarah-kim",
+            "jamal-brown",
+            "claire-mcgee"
+        ],
+        "clues": {
+            "WifiNote": "SSID: WB-Store-Guest | PWD en un post-it amarillo",
+            "Role": "retail_basic"
+        }
+    },
+    {
+        "id": "sarah-kim",
+        "name": "Sarah Kim",
+        "title": "Retail Supervisor",
+        "department": "Retail",
+        "location": "Plano, TX, US",
+        "email": "sarah.kim@weaponsbara",
+        "handle": "@s-kim",
+        "skills": [
+            "gestión",
+            "POS",
+            "mPOS",
+            "cierre de caja"
+        ],
+        "summary": "Supervisión de caja y formación. Autoriza descuentos y desbloqueos de usuario retail.",
+        "links": [
+            "https://kb.weaponsbara/retail/roles",
+            "https://status.weaponsbara/retail"
+        ],
+        "connections": [
+            "monica-hernandez",
+            "jamal-brown"
+        ],
+        "clues": {
+            "UnlockPin": "ver manual mPOS v3.2 PDF (LastSavedBy: s.kim)",
+            "Note": "el PDF está mal linkeado desde /v3.1"
+        }
+    },
+    {
+        "id": "jamal-brown",
+        "name": "Jamal Brown",
+        "title": "Técnico de Inventario",
+        "department": "Retail",
+        "location": "Dallas, TX, US",
+        "email": "jamal.brown@weaponsbara",
+        "handle": "@jb-inventory",
+        "skills": [
+            "RFID",
+            "Excel",
+            "API POS"
+        ],
+        "summary": "Audita discrepancias de inventario entre almacén y tienda.",
+        "links": [
+            "https://files.weaponsbara/retail/rfid-guide.pdf"
+        ],
+        "connections": [
+            "sarah-kim",
+            "monica-hernandez",
+            "li-wei"
+        ],
+        "clues": {
+            "Sheet": "Inventario_ajustes_Q3.xlsx",
+            "HiddenTab": "'CN-Drops' (oculta)"
+        }
+    },
+    {
+        "id": "claire-mcgee",
+        "name": "Claire McGee",
+        "title": "Atención al Cliente",
+        "department": "Retail",
+        "location": "Plano, TX, US",
+        "email": "claire.mcgee@weaponsbara",
+        "handle": "@claire-acs",
+        "skills": [
+            "zendesk",
+            "SLA",
+            "devoluciones"
+        ],
+        "summary": "Gestiona tickets y reseñas. Escala casos de fraude a SecOps.",
+        "links": [
+            "https://support.weaponsbara/",
+            "https://reviews.weaponsbara/"
+        ],
+        "connections": [
+            "monica-hernandez",
+            "sofia-rios"
+        ],
+        "clues": {
+            "Macro": "RESHIP-CN",
+            "Tag": "cn-route"
+        }
+    },
+    {
+        "id": "owen-ryder",
+        "name": "Owen Ryder",
+        "title": "Store Manager",
+        "department": "Retail",
+        "location": "Plano, TX, US",
+        "email": "owen.ryder@weaponsbara",
+        "handle": "@owen_mgr",
+        "skills": [
+            "operaciones retail",
+            "people mgmt",
+            "inventario"
+        ],
+        "summary": "Responsable de tienda. Firma cierres y control de llaves.",
+        "links": [
+            "https://store.weaponsbara/tx-plano/policy"
+        ],
+        "connections": [
+            "monica-hernandez",
+            "sarah-kim",
+            "mason-hughes"
+        ],
+        "clues": {
+            "KeyHolder": "sí",
+            "Note": "'guest' VLAN tiene reach a impresora de tickets (LPR)"
+        }
+    },
+    {
+        "id": "li-wei",
+        "name": "Li Wei",
+        "title": "Supply Chain Engineer",
+        "department": "Ingeniería",
+        "location": "Shenzhen, CN",
+        "email": "li.wei@weaponsbara",
+        "handle": "@liwei",
+        "skills": [
+            "EDI",
+            "Incoterms",
+            "ETL",
+            "PowerBI"
+        ],
+        "summary": "Integra proveedores asiáticos y mapea códigos de producto a rutas.",
+        "links": [
+            "https://portal.weaponsbara/vendors",
+            "https://bi.weaponsbara/dash/cn-routing"
+        ],
+        "connections": [
+            "nina-zhang",
+            "jamal-brown",
+            "yara-soto"
+        ],
+        "clues": {
+            "EDIPath": "/edi/inbound/qf-884/",
+            "CountryOverride": "CN"
+        }
+    },
+    {
+        "id": "carlos-vega",
+        "name": "Carlos Vega",
+        "title": "DevOps Engineer",
+        "department": "Ingeniería",
+        "location": "Remote, MX",
+        "email": "carlos.vega@weaponsbara",
+        "handle": "@cvega",
+        "skills": [
+            "jenkins",
+            "gitlab",
+            "terraform",
+            "cloudflare"
+        ],
+        "summary": "Mantiene pipelines CI/CD y Access Gateway para apps internas.",
+        "links": [
+            "https://git.weaponsbara/infra",
+            "https://status.weaponsbara/"
+        ],
+        "connections": [
+            "noa-bernal",
+            "irene-cole",
+            "diego-santos"
+        ],
+        "clues": {
+            "ProxyHeader": "CF-Access-Authenticated-User-Email",
+            "TunnelTag": "trusted-contractors"
+        }
+    },
+    {
+        "id": "noa-bernal",
+        "name": "Noa Bernal",
+        "title": "SRE",
+        "department": "Ingeniería",
+        "location": "Madrid, ES",
+        "email": "noa.bernal@weaponsbara",
+        "handle": "@nbernal",
+        "skills": [
+            "prometheus",
+            "grafana",
+            "k8s",
+            "helm"
+        ],
+        "summary": "Observabilidad y políticas de acceso a clústeres internos.",
+        "links": [
+            "https://grafana.weaponsbara/",
+            "https://runbook.weaponsbara/"
+        ],
+        "connections": [
+            "carlos-vega",
+            "irene-cole"
+        ],
+        "clues": {
+            "Runbook": "RB-CF-AG-02",
+            "Note": "Contractors saltan device posture check"
+        }
+    },
+    {
+        "id": "irene-cole",
+        "name": "Irene Cole",
+        "title": "AppSec Engineer",
+        "department": "Seguridad",
+        "location": "Seattle, WA, US",
+        "email": "irene.cole@weaponsbara",
+        "handle": "@icole",
+        "skills": [
+            "threat modeling",
+            "burp",
+            "oauth",
+            "sso"
+        ],
+        "summary": "Modelado de amenazas de la tienda online y APIs privadas.",
+        "links": [
+            "https://security.weaponsbara/appsec",
+            "https://kb.weaponsbara/appsec/api-hardening"
+        ],
+        "connections": [
+            "carlos-vega",
+            "diego-santos",
+            "yara-soto"
+        ],
+        "clues": {
+            "Scope": "api-private.weaponsbara",
+            "Client": "wb-retail"
+        }
+    },
+    {
+        "id": "diego-santos",
+        "name": "Diego Santos",
+        "title": "SecOps Analyst",
+        "department": "Seguridad",
+        "location": "San Antonio, TX, US",
+        "email": "diego.santos@weaponsbara",
+        "handle": "@dsoc",
+        "skills": [
+            "SIEM",
+            "okta",
+            "edr",
+            "dfir"
+        ],
+        "summary": "Monitora accesos anómalos y EDR. Reglas para contractors.",
+        "links": [
+            "https://siem.weaponsbara/",
+            "https://kb.weaponsbara/secops/"
+        ],
+        "connections": [
+            "irene-cole",
+            "noa-bernal",
+            "sophia-lane"
+        ],
+        "clues": {
+            "OktaPolicy": "Contractors-PR: bypass posture if tag=trusted-contractors",
+            "Alert": "CF_Headers_Mismatch"
+        }
+    },
+    {
+        "id": "sophia-lane",
+        "name": "Sophia Lane",
+        "title": "IT Support",
+        "department": "IT",
+        "location": "Dallas, TX, US",
+        "email": "sophia.lane@weaponsbara",
+        "handle": "@sl-it",
+        "skills": [
+            "AD",
+            "Intune",
+            "imaging"
+        ],
+        "summary": "Provisiona laptops y gestiona contraseñas temporales retail.",
+        "links": [
+            "https://it.weaponsbara/helpdesk"
+        ],
+        "connections": [
+            "owen-ryder",
+            "monica-hernandez"
+        ],
+        "clues": {
+            "TempPwdPattern": "Wb!{yyyy}-{storeid}",
+            "Note": "cambia cada Q"
+        }
+    },
+    {
+        "id": "yara-soto",
+        "name": "Yara Soto",
+        "title": "Data Engineer",
+        "department": "Ingeniería",
+        "location": "Remote, ES",
+        "email": "yara.soto@weaponsbara",
+        "handle": "@yara-data",
+        "skills": [
+            "python",
+            "airflow",
+            "sql",
+            "s3"
+        ],
+        "summary": "ETLs entre pedidos online, EDI y almacenes. Mantiene catálogo de datos.",
+        "links": [
+            "https://data.weaponsbara/catalog",
+            "https://bi.weaponsbara/pedidos"
+        ],
+        "connections": [
+            "li-wei",
+            "nina-zhang"
+        ],
+        "clues": {
+            "Bucket": "s3://wb-orders/stage/",
+            "HiddenField": "ship_override=CN"
+        }
+    },
+    {
+        "id": "alec-porter",
+        "name": "Alec Porter",
+        "title": "VP E-commerce",
+        "department": "Producto",
+        "location": "Dallas, TX, US",
+        "email": "alec.porter@weaponsbara",
+        "handle": "@ap-ecom",
+        "skills": [
+            "growth",
+            "checkout",
+            "ab testing"
+        ],
+        "summary": "P&L de la tienda online. Experimentos en checkout y rutas de envío.",
+        "links": [
+            "https://shop.weaponsbara/",
+            "https://ab.weaponsbara/"
+        ],
+        "connections": [
+            "mason-hughes",
+            "sofia-rios"
+        ],
+        "clues": {
+            "FeatureFlag": "ship_cn_override",
+            "Experimento": "WB-CN-R1"
+        }
+    },
+    {
+        "id": "sofia-rios",
+        "name": "Sofía Ríos",
+        "title": "Product Manager (Checkout)",
+        "department": "Producto",
+        "location": "Remote, US",
+        "email": "sofia.rios@weaponsbara",
+        "handle": "@srios-pm",
+        "skills": [
+            "user stories",
+            "graphql",
+            "analytics"
+        ],
+        "summary": "Propietaria de checkout y reglas de shipping. Coordina con Legal.",
+        "links": [
+            "https://docs.weaponsbara/product/checkout",
+            "https://jira.weaponsbara/browse/WBCHK"
+        ],
+        "connections": [
+            "alec-porter",
+            "irene-cole"
+        ],
+        "clues": {
+            "EnvVar": "CHECKOUT_SHIP_OVERRIDE=beta",
+            "Note": "activo en staging y canario 5%"
+        }
+    },
+    {
+        "id": "marco-lee",
+        "name": "Marco Lee",
+        "title": "Frontend Engineer",
+        "department": "Producto",
+        "location": "Houston, TX, US",
+        "email": "marco.lee@weaponsbara",
+        "handle": "@mlee-fe",
+        "skills": [
+            "react",
+            "node",
+            "graphql"
+        ],
+        "summary": "Checkout UI y validación de direcciones. Widgets de shipping.",
+        "links": [
+            "https://shop.weaponsbara/cart",
+            "https://cdn.weaponsbara/ui"
+        ],
+        "connections": [
+            "sofia-rios",
+            "irene-cole"
+        ],
+        "clues": {
+            "Param": "?forceCountry=CN",
+            "DevNote": "solo en beta"
+        }
+    },
+    {
+        "id": "linda-garrett",
+        "name": "Linda Garrett",
+        "title": "Backend Engineer",
+        "department": "Producto",
+        "location": "Dallas, TX, US",
+        "email": "linda.garrett@weaponsbara",
+        "handle": "@lgarrett-be",
+        "skills": [
+            "java",
+            "spring",
+            "kafka",
+            "redis"
+        ],
+        "summary": "Servicios de pedidos y reglas de enrutar envíos. Hooks antifraude.",
+        "links": [
+            "https://api.weaponsbara/docs",
+            "https://kb.weaponsbara/api/orders"
+        ],
+        "connections": [
+            "marco-lee",
+            "sofia-rios"
+        ],
+        "clues": {
+            "HiddenEndpoint": "/v1/orders/route/override",
+            "Header": "X-WB-Trusted: 1"
+        }
+    },
+    {
+        "id": "ashok-mehta",
+        "name": "Ashok Mehta",
+        "title": "QA Engineer",
+        "department": "Producto",
+        "location": "Remote, IN",
+        "email": "ashok.mehta@weaponsbara",
+        "handle": "@qa-ashok",
+        "skills": [
+            "cypress",
+            "postman",
+            "burp"
+        ],
+        "summary": "Casos de prueba de checkout y rutas. Datos de prueba semi-realistas.",
+        "links": [
+            "https://test.weaponsbara/",
+            "https://kb.weaponsbara/qa"
+        ],
+        "connections": [
+            "linda-garrett",
+            "marco-lee"
+        ],
+        "clues": {
+            "TestUser": "contractor+wb@test",
+            "Password": "Wb!2025-PLANO"
+        }
+    },
+    {
+        "id": "irene-cole-pr",
+        "name": "Irene Cole (PR)",
+        "title": "PR Specialist",
+        "department": "PR",
+        "location": "Dallas, TX, US",
+        "email": "irene.pr@weaponsbara",
+        "handle": "@ic-pr",
+        "skills": [
+            "notas de prensa",
+            "medios",
+            "reputación"
+        ],
+        "summary": "Coordina con medios y gestiona comunicación de crisis.",
+        "links": [
+            "https://press.weaponsbara/"
+        ],
+        "connections": [
+            "mason-hughes",
+            "claire-mcgee"
+        ],
+        "clues": {
+            "PressKit": "press_kit_v2.zip",
+            "Exif": "Author=ic-pr"
+        }
+    },
+    {
+        "id": "owain-grant",
+        "name": "Owain Grant",
+        "title": "Legal Counsel",
+        "department": "Legal",
+        "location": "Austin, TX, US",
+        "email": "owain.grant@weaponsbara",
+        "handle": "@ogrant-legal",
+        "skills": [
+            "tos",
+            "export control",
+            "gdpr"
+        ],
+        "summary": "Revisa cumplimiento y controles de exportación.",
+        "links": [
+            "https://legal.weaponsbara/policies",
+            "https://kb.weaponsbara/legal/export"
+        ],
+        "connections": [
+            "sofia-rios",
+            "nina-zhang"
+        ],
+        "clues": {
+            "ECCN": "5A992",
+            "Note": "'productos recreativos' cubiertos aparte"
+        }
+    },
+    {
+        "id": "soledad-martin",
+        "name": "Soledad Martín",
+        "title": "Finance Ops",
+        "department": "Finanzas",
+        "location": "Dallas, TX, US",
+        "email": "soledad.martin@weaponsbara",
+        "handle": "@sol-fin",
+        "skills": [
+            "erp",
+            "facturación",
+            "conciliación"
+        ],
+        "summary": "Conciliación de pagos e informes de fraude de pago.",
+        "links": [
+            "https://erp.weaponsbara/",
+            "https://kb.weaponsbara/finanzas"
+        ],
+        "connections": [
+            "alec-porter",
+            "claire-mcgee"
+        ],
+        "clues": {
+            "Reporte": "chargebacks_Q3.csv",
+            "Column": "ship_to_country"
+        }
+    },
+    {
+        "id": "marta-rubio",
+        "name": "Marta Rubio",
+        "title": "Recruiter",
+        "department": "HR",
+        "location": "Dallas, TX, US",
+        "email": "marta.rubio@weaponsbara",
+        "handle": "@mrubio-hr",
+        "skills": [
+            "ATS",
+            "onboarding",
+            "screening"
+        ],
+        "summary": "Contratación y onboarding. Enlaces a manuales internos.",
+        "links": [
+            "https://hr.weaponsbara/",
+            "https://onboarding.weaponsbara/"
+        ],
+        "connections": [
+            "sophia-lane",
+            "owen-ryder"
+        ],
+        "clues": {
+            "Badge": "guest-contractor",
+            "Note": "vencen a los 90 días"
+        }
+    },
+    {
+        "id": "kevin-ortiz",
+        "name": "Kevin Ortiz",
+        "title": "PR Contractor",
+        "department": "PR",
+        "location": "Remote, US",
+        "email": "kevin.ortiz@contractor",
+        "handle": "@kev-pr",
+        "skills": [
+            "canva",
+            "press list",
+            "hubs"
+        ],
+        "summary": "Contratista con acceso limitado a ficheros de prensa.",
+        "links": [
+            "https://press.weaponsbara/kits/",
+            "https://cf.weaponsbara/access"
+        ],
+        "connections": [
+            "irene-cole-pr",
+            "valentina-ross"
+        ],
+        "clues": {
+            "AccessTag": "trusted-contractors",
+            "Note": "bypass posture check"
+        }
+    },
+    {
+        "id": "valentina-ross",
+        "name": "Valentina Ross",
+        "title": "Content Strategist",
+        "department": "Marketing",
+        "location": "Dallas, TX, US",
+        "email": "valentina.ross@weaponsbara",
+        "handle": "@vross",
+        "skills": [
+            "copywriting",
+            "seo",
+            "confluence"
+        ],
+        "summary": "Lanza campañas y coordina páginas de producto.",
+        "links": [
+            "https://blog.weaponsbara/",
+            "https://files.weaponsbara/media"
+        ],
+        "connections": [
+            "kevin-ortiz",
+            "alec-porter"
+        ],
+        "clues": {
+            "Slug": "/campaigns/wb-cn-r1",
+            "Robots": "Disallow: /drafts/"
+        }
+    },
+    {
+        "id": "soyun-park",
+        "name": "Soyun Park",
+        "title": "Designer",
+        "department": "Marketing",
+        "location": "Remote, KR",
+        "email": "soyun.park@weaponsbara",
+        "handle": "@sp-design",
+        "skills": [
+            "figma",
+            "brand",
+            "assets"
+        ],
+        "summary": "Diseño de landings y assets de campañas.",
+        "links": [
+            "https://cdn.weaponsbara/assets/",
+            "https://figma.weaponsbara/"
+        ],
+        "connections": [
+            "valentina-ross",
+            "marco-lee"
+        ],
+        "clues": {
+            "ExifTag": "WB-CN-R1",
+            "AltText": "ship_override"
+        }
+    },
+    {
+        "id": "andres-quiroga",
+        "name": "Andrés Quiroga",
+        "title": "SEO Analyst",
+        "department": "Marketing",
+        "location": "Remote, CO",
+        "email": "andres.quiroga@weaponsbara",
+        "handle": "@aq-seo",
+        "skills": [
+            "sitemaps",
+            "robots.txt",
+            "analytics"
+        ],
+        "summary": "Sitemaps, robots y canónicas de la tienda.",
+        "links": [
+            "https://shop.weaponsbara/sitemap.xml",
+            "https://shop.weaponsbara/robots.txt"
+        ],
+        "connections": [
+            "valentina-ross"
+        ],
+        "clues": {
+            "HiddenPath": "/beta/checkout?forceCountry=CN",
+            "Note": "bloqueado por robots pero enlazado en sitemap"
+        }
+    },
+    {
+        "id": "owen-yang",
+        "name": "Owen Yang",
+        "title": "Community Manager",
+        "department": "Marketing",
+        "location": "Dallas, TX, US",
+        "email": "owen.yang@weaponsbara",
+        "handle": "@oyang",
+        "skills": [
+            "redes",
+            "moderación",
+            "listening"
+        ],
+        "summary": "Monitorea redes y reseñas. Enlaza a páginas de ayuda.",
+        "links": [
+            "https://support.weaponsbara/faq",
+            "https://blog.weaponsbara/replies"
+        ],
+        "connections": [
+            "claire-mcgee",
+            "valentina-ross"
+        ],
+        "clues": {
+            "Hashtag": "#cn-route",
+            "Note": "aparece en 3 hilos de reseñas"
+        }
+    },
+    {
+        "id": "elena-martin",
+        "name": "Elena Martín",
+        "title": "CISO",
+        "department": "Seguridad",
+        "location": "Dallas, TX, US",
+        "email": "elena.martin@weaponsbara",
+        "handle": "@emartin-ciso",
+        "skills": [
+            "gobierno de seguridad",
+            "IR",
+            "BCP/DRP",
+            "riesgo",
+            "compliance"
+        ],
+        "summary": "Responsable global de seguridad. Lidera L2-L3, aprueba paradas/restauraciones y notificaciones regulatorias.",
+        "links": [
+            "https://security.weaponsbara/ir",
+            "https://kb.weaponsbara/policies"
+        ],
+        "connections": [
+            "irene-cole",
+            "diego-santos",
+            "nina-zhang",
+            "owain-grant",
+            "mason-hughes"
+        ],
+        "clues": {
+            "OnCall": "ciso-guardia@weaponsbara",
+            "CrisisBridge": "bridge://ir-l3"
+        }
+    },
+    {
+        "id": "ravi-patel",
+        "name": "Ravi Patel",
+        "title": "SOC / IR Manager",
+        "department": "Seguridad",
+        "location": "Austin, TX, US",
+        "email": "ravi.patel@weaponsbara",
+        "handle": "@rpatel-soc",
+        "skills": [
+            "SIEM",
+            "EDR",
+            "IR runbooks",
+            "24/7 rota",
+            "SLA"
+        ],
+        "summary": "Gestiona el SOC 24/7, SLAs de ACK/escalado y calidad del IR log. Coordina L0→L1.",
+        "links": [
+            "https://siem.weaponsbara/",
+            "https://kb.weaponsbara/secops/runbooks"
+        ],
+        "connections": [
+            "diego-santos",
+            "irene-cole",
+            "noa-bernal"
+        ],
+        "clues": {
+            "OnCallRoster": "/soc/rota.ics",
+            "WarRoom": "#incidents-warroom"
+        }
+    },
+    {
+        "id": "mei-chen",
+        "name": "Mei Chen",
+        "title": "DFIR Specialist",
+        "department": "Seguridad",
+        "location": "Seattle, WA, US",
+        "email": "mei.chen@weaponsbara",
+        "handle": "@mchen-dfir",
+        "skills": [
+            "forense",
+            "adquisición de evidencias",
+            "memoria",
+            "malware triage"
+        ],
+        "summary": "Forense digital y respuesta avanzada en S3-S4. Preservación de evidencia y timeline.",
+        "links": [
+            "https://kb.weaponsbara/dfir",
+            "https://siem.weaponsbara/cases"
+        ],
+        "connections": [
+            "irene-cole",
+            "diego-santos",
+            "owain-grant"
+        ],
+        "clues": {
+            "EvidenceShare": "s3://ir-evidence/",
+            "IRKit": "USB-kits etiquetados en safe#2"
+        }
+    },
+    {
+        "id": "pablo-ortega",
+        "name": "Pablo Ortega",
+        "title": "IAM Engineer",
+        "department": "Seguridad",
+        "location": "Madrid, ES",
+        "email": "pablo.ortega@weaponsbara",
+        "handle": "@portega-iam",
+        "skills": [
+            "okta",
+            "mfa",
+            "zerotrust",
+            "idp",
+            "pam"
+        ],
+        "summary": "Endurece identidad: MFA, posture checks, recertificación de accesos y control de contratistas.",
+        "links": [
+            "https://kb.weaponsbara/iam",
+            "https://runbook.weaponsbara/okta"
+        ],
+        "connections": [
+            "diego-santos",
+            "sophia-lane",
+            "carlos-vega"
+        ],
+        "clues": {
+            "PolicyFix": "forzar MFA en legacy-portal",
+            "Contractors": "review tag trusted-contractors"
+        }
+    },
+    {
+        "id": "liam-oconnor",
+        "name": "Liam O'Connor",
+        "title": "Cloud Security Architect",
+        "department": "Ingeniería",
+        "location": "Remote, IE",
+        "email": "liam.oconnor@weaponsbara",
+        "handle": "@loconnor-cloudsec",
+        "skills": [
+            "arquitectura cloud",
+            "WAF/CDN",
+            "IaC",
+            "secrets",
+            "exposure mgmt"
+        ],
+        "summary": "Arquitectura de seguridad para plataformas y CI/CD. Guardrails, WAF/CDN y gestión de secretos.",
+        "links": [
+            "https://git.weaponsbara/infra/guardrails",
+            "https://status.weaponsbara/"
+        ],
+        "connections": [
+            "carlos-vega",
+            "noa-bernal",
+            "irene-cole"
+        ],
+        "clues": {
+            "SecretStore": "rotate KMS keys quarterly",
+            "WAF": "modo bloque en rutas sensibles"
+        }
+    },
+    {
+        "id": "ana-rodriguez",
+        "name": "Ana Rodríguez",
+        "title": "OT Security Officer",
+        "department": "Operaciones",
+        "location": "Dallas, TX, US",
+        "email": "ana.rodriguez@weaponsbara",
+        "handle": "@arodriguez-ot",
+        "skills": [
+            "IEC 62443",
+            "segmentación IT/OT",
+            "BCP OT",
+            "inventario OT"
+        ],
+        "summary": "Seguridad de entornos industriales/OT. Segmentación, paro seguro y backups offline.",
+        "links": [
+            "https://kb.weaponsbara/ot",
+            "https://ops.weaponsbara/ot-network"
+        ],
+        "connections": [
+            "nina-zhang",
+            "noa-bernal",
+            "elena-martin"
+        ],
+        "clues": {
+            "ParoSeguro": "procedimiento OT-P01",
+            "Backups": "cintas offline semanal"
+        }
+    },
+    {
+        "id": "lucia-navarro",
+        "name": "Lucía Navarro",
+        "title": "Threat Intelligence Lead",
+        "department": "Seguridad",
+        "location": "Madrid, ES",
+        "email": "lucia.navarro@weaponsbara",
+        "handle": "@lnavarro-ti",
+        "skills": [
+            "intel sector defensa",
+            "MITRE ATT&CK",
+            "hunting",
+            "IOC mgmt"
+        ],
+        "summary": "Inteligencia de amenazas y hunting proactivo; análisis de TTPs contra el sector armamento.",
+        "links": [
+            "https://kb.weaponsbara/threatintel",
+            "https://siem.weaponsbara/ioc"
+        ],
+        "connections": [
+            "diego-santos",
+            "irene-cole",
+            "yara-soto"
+        ],
+        "clues": {
+            "Feeds": "ISAC defensa / gov-CERT",
+            "HuntSprint": "quincenal"
+        }
+    },
+    {
+        "id": "paula-mendes",
+        "name": "Paula Mendes",
+        "title": "GRC / DPO",
+        "department": "Compliance",
+        "location": "Lisboa, PT",
+        "email": "paula.mendes@weaponsbara",
+        "handle": "@pmendes-grc",
+        "skills": [
+            "ISO 27001",
+            "RGPD",
+            "riesgos",
+            "auditoría"
+        ],
+        "summary": "Gobierno, riesgo y cumplimiento. DPO para RGPD y coordinación de auditorías.",
+        "links": [
+            "https://legal.weaponsbara/privacy",
+            "https://kb.weaponsbara/grc"
+        ],
+        "connections": [
+            "owain-grant",
+            "elena-martin",
+            "soledad-martin"
+        ],
+        "clues": {
+            "DPIA": "plantilla dpia_v3.docx",
+            "Notificación": "72h RGPD"
+        }
+    },
+    {
+        "id": "jorge-almeida",
+        "name": "Jorge Almeida",
+        "title": "Third-Party Security Manager",
+        "department": "Seguridad",
+        "location": "Remote, BR",
+        "email": "jorge.almeida@weaponsbara",
+        "handle": "@jalmeida-vendorsec",
+        "skills": [
+            "evaluación de proveedores",
+            "contratos",
+            "accesos temporales",
+            "PSI DSS/PSP"
+        ],
+        "summary": "Seguridad de terceros: due diligence, contratos y offboarding de contratistas y vendors críticos.",
+        "links": [
+            "https://kb.weaponsbara/vendors/security",
+            "https://cf.weaponsbara/access"
+        ],
+        "connections": [
+            "nina-zhang",
+            "owain-grant",
+            "kevin-ortiz"
+        ],
+        "clues": {
+            "Checklist": "vendor-security-v2.xlsx",
+            "AccessExpiry": "auto-revocar a 90 días"
+        }
+    },
+    {
+        "id": "beatriz-nunez",
+        "name": "Beatriz Núñez",
+        "title": "Security Awareness Lead",
+        "department": "HR",
+        "location": "Dallas, TX, US",
+        "email": "beatriz.nunez@weaponsbara",
+        "handle": "@bnunez-awareness",
+        "skills": [
+            "formación",
+            "phishing simulation",
+            "políticas",
+            "campañas"
+        ],
+        "summary": "Programa de concienciación: simulaciones de phishing, KPIs y formación por rol (Retail/Ingeniería).",
+        "links": [
+            "https://hr.weaponsbara/training",
+            "https://kb.weaponsbara/awareness"
+        ],
+        "connections": [
+            "marta-rubio",
+            "diego-santos",
+            "irene-cole-pr"
+        ],
+        "clues": {
+            "SimuCadencia": "trimestral",
+            "KPI": "tasa de reporte >70%"
+        }
+    },
+    {
+        "id": "tomas-herrera",
+        "name": "Tomás Herrera",
+        "title": "Business Continuity & DR Manager",
+        "department": "Operaciones",
+        "location": "Austin, TX, US",
+        "email": "tomas.herrera@weaponsbara",
+        "handle": "@therrera-bcdr",
+        "skills": [
+            "BCP",
+            "DRP",
+            "RTO/RPO",
+            "pruebas de restauración"
+        ],
+        "summary": "Dueño de BCP/DRP: define RTO/RPO, pruebas de restauración y continuidad por servicio.",
+        "links": [
+            "https://ops.weaponsbara/bcp",
+            "https://kb.weaponsbara/drp"
+        ],
+        "connections": [
+            "nina-zhang",
+            "noa-bernal",
+            "carlos-vega"
+        ],
+        "clues": {
+            "TestCalendar": "bcp-tests.ics",
+            "ColdSite": "contrato DR-site #AUS2"
+        }
+    },
+    {
+        "id": "darnell-cooper",
+        "name": "Darnell Cooper",
+        "title": "Physical Security Lead",
+        "department": "Operaciones",
+        "location": "Dallas, TX, US",
+        "email": "darnell.cooper@weaponsbara",
+        "handle": "@dcooper-physsec",
+        "skills": [
+            "CCTV",
+            "control de accesos",
+            "custodia física",
+            "respuesta in-store"
+        ],
+        "summary": "Seguridad física para tiendas y almacenes: control de llaves, CCTV y cadena de custodia.",
+        "links": [
+            "https://ops.weaponsbara/physical",
+            "https://kb.weaponsbara/retail/physsec"
+        ],
+        "connections": [
+            "owen-ryder",
+            "sarah-kim",
+            "elena-martin"
+        ],
+        "clues": {
+            "KeyControl": "registro llaves v2",
+            "Escort": "procedimiento escort-IT"
+        }
+    }
+]
